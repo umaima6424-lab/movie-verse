@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies | MovieVerse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="movies">
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <svg class="a" viewBox="0 0 40 40" aria-hidden="true">
+            <rect width="40" height="40" rx="12" fill="#a855f7"/>
+            <path d="M16 11 L30 20 L16 29 Z" fill="white"/>
+        </svg>
+        Movie<span>Verse</span>
+    </a>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a class="active" href="movies.html">Movies</a>
+        <a href="about.html" class="active">About</a>
+    </nav>
+</header>
+<svg class="hero-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" fill="none" role="img" aria-label="Film reel, clapperboard and play button illustration">
+    <defs>
+        <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#c084fc"/>
+            <stop offset="1" stop-color="#7a46aa"/>
+        </linearGradient>
+        <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f472b6"/>
+            <stop offset="1" stop-color="#d6679f"/>
+        </linearGradient>
+        <linearGradient id="soft" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#fac2de"/>
+        </linearGradient>
+        <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="40"/>
+        </filter>
+        <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+            <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#a855f7" flood-opacity="0.35"/>
+        </filter>
+        <path id="spark" d="M0 -14 C2 -4 4 -2 14 0 C4 2 2 4 0 14 C-2 4 -4 2 -14 0 C-4 -2 -2 -4 0 -14 Z"/>
+    </defs>
+
+    <circle cx="280" cy="230" r="170" fill="#a855f7" opacity="0.28" filter="url(#blur)"/>
+    <circle cx="430" cy="140" r="90" fill="#ec4899" opacity="0.22" filter="url(#blur)"/>
+
+    <g transform="rotate(-5 280 410)">
+        <rect x="30" y="384" width="500" height="50" rx="10" fill="#17132a" stroke="#302344" stroke-width="2"/>
+        <g fill="#f8f5ff" opacity="0.55">
+            <rect x="48" y="392" width="16" height="8" rx="2"/><rect x="84" y="392" width="16" height="8" rx="2"/>
+            <rect x="120" y="392" width="16" height="8" rx="2"/><rect x="156" y="392" width="16" height="8" rx="2"/>
+            <rect x="192" y="392" width="16" height="8" rx="2"/><rect x="228" y="392" width="16" height="8" rx="2"/>
+            <rect x="264" y="392" width="16" height="8" rx="2"/><rect x="300" y="392" width="16" height="8" rx="2"/>
+            <rect x="336" y="392" width="16" height="8" rx="2"/><rect x="372" y="392" width="16" height="8" rx="2"/>
+            <rect x="408" y="392" width="16" height="8" rx="2"/><rect x="444" y="392" width="16" height="8" rx="2"/>
+            <rect x="480" y="392" width="16" height="8" rx="2"/>
+            <rect x="48" y="418" width="16" height="8" rx="2"/><rect x="84" y="418" width="16" height="8" rx="2"/>
+            <rect x="120" y="418" width="16" height="8" rx="2"/><rect x="156" y="418" width="16" height="8" rx="2"/>
+            <rect x="192" y="418" width="16" height="8" rx="2"/><rect x="228" y="418" width="16" height="8" rx="2"/>
+            <rect x="264" y="418" width="16" height="8" rx="2"/><rect x="300" y="418" width="16" height="8" rx="2"/>
+            <rect x="336" y="418" width="16" height="8" rx="2"/><rect x="372" y="418" width="16" height="8" rx="2"/>
+            <rect x="408" y="418" width="16" height="8" rx="2"/><rect x="444" y="418" width="16" height="8" rx="2"/>
+            <rect x="480" y="418" width="16" height="8" rx="2"/>
+        </g>
+        <rect x="150" y="403" width="60" height="18" rx="4" fill="url(#purple)" opacity="0.8"/>
+        <rect x="260" y="403" width="60" height="18" rx="4" fill="url(#pink)" opacity="0.8"/>
+        <rect x="370" y="403" width="60" height="18" rx="4" fill="url(#purple)" opacity="0.8"/>
+    </g>
+
+    <g filter="url(#shadow)">
+        <circle cx="185" cy="235" r="125" fill="url(#purple)"/>
+        <circle cx="185" cy="235" r="125" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
+        <circle cx="185" cy="235" r="104" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+        <g fill="#0b0919" fill-opacity="0.82">
+            <circle cx="255" cy="235" r="25"/>
+            <circle cx="220" cy="295.6" r="25"/>
+            <circle cx="150" cy="295.6" r="25"/>
+            <circle cx="115" cy="235" r="25"/>
+            <circle cx="150" cy="174.4" r="25"/>
+            <circle cx="220" cy="174.4" r="25"/>
+        </g>
+        <circle cx="185" cy="235" r="20" fill="url(#soft)"/>
+        <circle cx="185" cy="235" r="7" fill="#7a46aa"/>
+    </g>
+
+    <g transform="translate(325 150)" filter="url(#shadow)">
+        <rect x="0" y="44" width="190" height="150" rx="16" fill="#17132a" stroke="#a855f7" stroke-width="2.5"/>
+        <rect x="18" y="64" width="80" height="8" rx="4" fill="#f8f5ff" opacity="0.5"/>
+        <rect x="18" y="82" width="52" height="8" rx="4" fill="#f8f5ff" opacity="0.25"/>
+        <rect x="112" y="64" width="60" height="8" rx="4" fill="#fac2de" opacity="0.5"/>
+        <circle cx="95" cy="136" r="34" fill="url(#pink)"/>
+        <path d="M86 120 L112 136 L86 152 Z" fill="#ffffff"/>
+        <g transform="rotate(-14 0 44)">
+            <rect x="0" y="6" width="190" height="38" rx="9" fill="#f8f5ff"/>
+            <path d="M18 6 H44 L26 44 H0 V20 Q0 6 18 6 Z" fill="#7a46aa"/>
+            <path d="M62 6 H88 L70 44 H44 Z" fill="#ec4899"/>
+            <path d="M106 6 H132 L114 44 H88 Z" fill="#7a46aa"/>
+            <path d="M150 6 H176 L158 44 H132 Z" fill="#ec4899"/>
+        </g>
+        <circle cx="0" cy="44" r="6" fill="#fac2de"/>
+    </g>
+
+    <g fill="#ffffff">
+        <use href="#spark" transform="translate(70 80) scale(1.2)" opacity="0.9"/>
+        <use href="#spark" transform="translate(480 70) scale(0.9)" opacity="0.8"/>
+        <use href="#spark" transform="translate(520 300) scale(0.7)" opacity="0.7"/>
+        <use href="#spark" transform="translate(330 60) scale(0.6)" opacity="0.6"/>
+    </g>
+    <g fill="#fac2de">
+        <circle cx="40" cy="190" r="5" opacity="0.7"/>
+        <circle cx="410" cy="110" r="4" opacity="0.8"/>
+        <circle cx="545" cy="200" r="6" opacity="0.5"/>
+        <circle cx="300" cy="340" r="4" opacity="0.6"/>
+    </g>
+    <g fill="#ec4899">
+        <circle cx="120" cy="50" r="4" opacity="0.8"/>
+        <circle cx="500" cy="360" r="5" opacity="0.6"/>
+    </g>
+</svg>
+  <div>
+        <br><br><span class="x">EXPLORE THE COLLECTION</span>
+                <h2 class="y"> . Discover <span>Movies</span></h2>
+            </div>
+<section class="explorer">
+        <input type="search" id="movie-search"
+            data-js="movie-search"
+            placeholder="Search movies..."
+            aria-label="Search movies">
+
+        <div class="filters" id="genre-filters">
+            <button class="filter-btn-active" data-genre="all">All</button>
+            <button class="filter-btn" data-genre="action">Action</button>
+            <button class="filter-btn" data-genre="drama">Drama</button>
+            <button class="filter-btn" data-genre="scifi">Sci-Fi</button>
+            <button class="filter-btn" data-genre="comedy">Comedy</button>
+        </div>
+    </section>
+     <section class="section">
+        <div class="section-title">
+            <h2 class="d">Popular <span >Movies</span></h2>
+            <span class="tags">DEMO COLLECTION</span>
+        </div>
+     <br>
+        <div class="movie-grid" id="movie-grid" data-js="movie-grid">
+            <article class="movie-card" data-movie-card data-genre="scifi">
+                <div class="poster poster-one"><span class="n">INCEPTION</span></div>
+                <div class="movie-info">
+                    <h3 data-movie-title>Inception</h3>
+                    <p class="h">2010 · Sci-Fi</p>
+                </div>
+            </article>
+
+            <article class="movie-card" data-movie-card data-genre="scifi">
+                <div class="poster poster-two"><span class="n">INTERSTELLAR</span></div>
+                <div class="movie-info">
+                    <h3 data-movie-title>Interstellar</h3>
+                    <p class="h">2014 · Sci-Fi</p>
+                </div>
+            </article>
+
+            <article class="movie-card" data-movie-card data-genre="action">
+                <div class="poster poster-three"><span class="n">THE BATMAN</span></div>
+                <div class="movie-info">
+                    <h3 data-movie-title>The Batman</h3>
+                    <p class="h">2022 · Action</p>
+                </div>
+            </article>
+
+            <article class="movie-card" data-movie-card data-genre="action">
+                <div class="poster poster-four"><span class="n">ENDGAME</span></div>
+                <div class="movie-info">
+                    <h3 data-movie-title>Avengers: Endgame</h3>
+                    <p class="h">2019 · Action</p>
+                </div>
+            </article>
+        </div>
+
+        <p id="movie-status" class="status" role="status" aria-live="polite"></p>
+
+        <template id="movie-card-template">
+            <article class="movie-card" data-movie-card>
+                <div class="poster" data-poster>
+                    <img data-movie-poster alt="">
+                </div>
+                <div class="movie-info">
+                    <h3 data-movie-title></h3>
+                    <p data-movie-year></p>
+                    <p data-movie-rating></p>
+                </div>
+            </article>
+        </template>
+    </section>
+</main>
+
+<footer>MovieVerse · Learning Project · 2026</footer>
+<script src="script.js"></script>
+</body>
+</html>
